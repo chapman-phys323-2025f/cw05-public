@@ -1,0 +1,18 @@
+[project]
+name = "array_calculus"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "YourName", email = "youremail@chapman.edu" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "marimo>=0.16.1",
+    "numpy>=2.3.3",
+    "pytest>=8.4.2",
+]
+
+[build-system]
+requires = ["uv_build>=0.8.15,<0.9.0"]
+build-backend = "uv_build"
